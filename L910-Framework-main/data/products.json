@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1,
+    "name": "Труханы",
+    "price": 67,
+    "isVegan": true,
+    "arrivalDate": "2024-02-15T10:00:00Z",
+    "ingredients": [
+      "Ткань",
+      "Пластик",
+      "Человеческая органика"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Лифон",
+    "price": 420,
+    "isVegan": false,
+    "arrivalDate": "2024-03-01T12:30:00Z",
+    "ingredients": [
+      "Грудь",
+      "Ткань"
+    ]
+  },
+  {
+    "id": 1771582472133,
+    "name": "Смазка",
+    "price": 1200,
+    "isVegan": true,
+    "ingredients": [
+      "Хз",
+      "Чет белое"
+    ],
+    "arrivalDate": "2026-02-20T10:14:32.133Z"
+  }
+]
